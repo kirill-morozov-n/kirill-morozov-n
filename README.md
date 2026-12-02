@@ -1,0 +1,26 @@
+### Hi, I'm Kirill 👋
+
+Software developer. I contribute to open source that helps people: Buddhist texts and practice, mental and physical health, ecology and climate.
+
+**Buddhism**
+- [Digital Pāḷi Dictionary](https://github.com/digitalpalidictionary/dpd-db): a database query tab, a page of Pāḷi resources, accessibility and caching in the webapp
+- [Sati](https://github.com/iitsldev/iit-calendar), an uposatha calendar and chanting app: chanting session fixes and a chant picker
+- [Buddhist University](https://github.com/buddhist-uni/buddhist-uni.github.io): search links to sutta translations
+- [HH Suttas](https://github.com/bkhpanigha/hh-suttas): glossary links and a Most Recent view for comments
+
+**Health**
+- [if·me](https://github.com/ifmeorg/ifme), a mental health communication app: Russian translation
+- [OpenMRS](https://github.com/openmrs), medical records for low-resource settings: translatable accessible names
+
+**Ecology and climate**
+- [Boavizta API](https://github.com/Boavizta/boaviztapi), environmental impact of IT: location warnings, IoT impacts, docs
+- [MegaDetector](https://github.com/agentmorris/MegaDetector), camera-trap AI for wildlife conservation
+- [OpenAQ Explorer](https://github.com/openaq/openaq-explorer), air quality data
+- Home energy and waste: [EMHASS](https://github.com/davidusb-geek/emhass), [Powercalc](https://github.com/bramstroker/homeassistant-powercalc), [Waste Collection Schedule](https://github.com/mampfes/hacs_waste_collection_schedule)
+
+**Chinese classics**
+- [殆知阁 Daizhige](https://github.com/daizhige-org/daizhigev20), classical Chinese texts including the Daoist Canon: restored a censored character from the Kanripo editions
+
+Earlier: 24 merged pull requests to [Kafka UI](https://github.com/provectus/kafka-ui).
+
+[All my merged pull requests](https://github.com/search?q=author%3Akirill-morozov-n+is%3Apr+is%3Amerged&type=pullrequests)
