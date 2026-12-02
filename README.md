@@ -4,6 +4,8 @@ Tech lead and architect, 17 years in technology. At [Morozco](https://morozco.te
 
 In open source I work on what helps people: Buddhist texts and practice, mental and physical health, ecology and climate.
 
+I also keep [Awesome Buddhist Open Source](https://github.com/kirill-morozov-n/awesome-buddhist-open-source), a curated list of open-source software and data for Buddhist texts, languages and practice.
+
 **Buddhism**
 - [Digital Pāḷi Dictionary](https://github.com/digitalpalidictionary/dpd-db): a database query tab, a page of Pāḷi resources, accessibility and caching in the webapp
 - [Sati](https://github.com/iitsldev/iit-calendar), an uposatha calendar and chanting app: chanting session fixes and a chant picker
