@@ -2,6 +2,29 @@
 
 Tech lead and architect, 17 years in technology. At [Morozco](https://morozco.tech) I build radical business process automation: products where AI agents work as part of the team.
 
+**What I build**
+
+My biggest project is a platform where brands run campaigns with content creators: briefs, videos, contracts and acts. I've been its tech lead and architect since 2025. I built the ad-marking pipeline that registers every ad creative with the national registry, about 2M creatives a month with no compliance incidents. I also built team workspaces with isolated data, online contract signing, and CI/CD for three environments.
+
+Automation for clients:
+- A brand-monitoring service for a marketing agency: 11 sources (VK, YouTube, TikTok, Instagram, Pinterest, review sites), 19 brands, from spec to production in 5 weeks.
+- An Instagram comment responder that answers, moves the conversation to direct messages and sends the lead magnet. In production since September 2026.
+- Supplier invoices from a mailbox into an ERP that has no API: an LLM and OCR read the invoice, browser automation enters it.
+- A waiting-room screen for clinics in Germany that calls patients to rooms on screen and by voice.
+
+My own products:
+- [Dao-Boy](https://github.com/kirill-morozov-n/dao-boy), an iPhone and Apple Watch app with three daily rings: strain, Qi and mindfulness. It reads Apple Health and WHOOP data.
+- [Basic Adequacy](https://adequa.cy), an adaptive test that gives a 0 to 10 index with a reliability score and a signed Open Badges certificate.
+- [Good News](https://github.com/kirill-morozov-n/good-news), a Telegram channel that runs on GitHub Actions: translated news, a daily audio research podcast, quotes and evening meditation audio.
+- [Alchemist](https://kirill-morozov-n.github.io/alchemist/), a game-like tracker for meditation and qigong practice.
+- [TasteGraph](https://tastegraph-rho.vercel.app), swipe-based recommendations across films, books, games and music.
+- Praxeon, a desktop workspace where AI employees work in folders and produce Word, Excel and PowerPoint files. I built it with a team of 25 AI agent roles: 257 commits in five weeks.
+- For myself: a Winamp-style player for macOS and iPhone with on-device transcription and Chromecast support, and a terminal for running several AI agents side by side.
+
+[Secrets of the Chinese Panda](https://www.youtube.com/@pandasecrets) is my media project about Daoist practice and Chinese culture, in Russian. Agents run the YouTube channel, the [Telegram channel](https://t.me/lazy_panda_tao) and the [wiki](https://pandasecrets.org): translation and voice-over, publishing, replies to comments, and a dashboard that shows me which decisions are mine to make.
+
+Before that: fintech and broker terminals (Freedom Finance, 4XC), analytics for SAS Institute and Mediascope, consulting at PwC, and healthtech for a practice in Germany. A few numbers from that work: terminal cold start from 8 s to 2 s, recovery time from 4 hours to 20 minutes, CI pass rate from 60% to 95%.
+
 In open source I work on what helps people: Buddhist texts and practice, mental and physical health, ecology and climate.
 
 I also keep [Awesome Buddhist Open Source](https://github.com/kirill-morozov-n/awesome-buddhist-open-source), a curated list of open-source software and data for Buddhist texts, languages and practice.
