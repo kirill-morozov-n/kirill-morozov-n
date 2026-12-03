@@ -28,14 +28,14 @@ I also keep [Awesome Buddhist Open Source](https://github.com/kirill-morozov-n/a
 **Recently merged**
 
 <!-- recent-prs:start -->
+- [indic-transliteration/sanscript.js#74](https://github.com/indic-transliteration/sanscript.js/pull/74): Escape accent values in the RegExp character classes (Dec 2026)
+- [agentmorris/MegaDetector#272](https://github.com/agentmorris/MegaDetector/pull/272): Add a batch\_size argument to run\_tiled\_inference (Dec 2026)
+- [ifmeorg/ifme#2578](https://github.com/ifmeorg/ifme/pull/2578): Add Kirill Morozov to contributors (Dec 2026)
+- [digitalpalidictionary/dpd-db#301](https://github.com/digitalpalidictionary/dpd-db/pull/301): #164 docs: fix links to the old website pages and link the GoldenDict API from the install pages (Dec 2026)
+- [daizhige-org/daizhigev20#53](https://github.com/daizhige-org/daizhigev20/pull/53): 三朝北盟会编：据 Kanripo 四库本回改底本现代词窜入 5 处 (Dec 2026)
+- [daizhige-org/daizhigev20#54](https://github.com/daizhige-org/daizhigev20/pull/54): 燕对录：补回被替换为「\*\*」的「本朝」二字 (Dec 2026)
 - [daizhige-org/daizhigev20#52](https://github.com/daizhige-org/daizhigev20/pull/52): README：新增「数据来源与已知限制」一节 (Dec 2026)
 - [daizhige-org/daizhigev20#51](https://github.com/daizhige-org/daizhigev20/pull/51): 云笈七签：卷三补回被替换为「\*\*」的「泛」字（据 Kanripo 诸本） (Dec 2026)
-- [mampfes/hacs_waste_collection_schedule#8268](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8268): fix(wastecollection\_mt): use curl\_cffi to avoid 403 (Dec 2026)
-- [bramstroker/homeassistant-powercalc#5237](https://github.com/bramstroker/homeassistant-powercalc/pull/5237): Show the session name while a measurement session is open (Nov 2026)
-- [openmrs/openmrs-esm-patient-management#2887](https://github.com/openmrs/openmrs-esm-patient-management/pull/2887): (fix) Translate hard-coded aria-labels and name overlay headers by their title (Nov 2026)
-- [bkhpanigha/hh-suttas#327](https://github.com/bkhpanigha/hh-suttas/pull/327): Add a Most Recent view to the comments page (Nov 2026)
-- [bkhpanigha/hh-suttas#326](https://github.com/bkhpanigha/hh-suttas/pull/326): Let links point to a glossary entry (Nov 2026)
-- [ifmeorg/ifme#2551](https://github.com/ifmeorg/ifme/pull/2551): Add Russian (ru) translation (Nov 2026)
 <!-- recent-prs:end -->
 
 Earlier: 24 merged pull requests to [Kafka UI](https://github.com/provectus/kafka-ui).
