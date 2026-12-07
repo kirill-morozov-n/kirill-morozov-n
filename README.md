@@ -53,14 +53,14 @@ I also keep [Awesome Buddhist Open Source](https://github.com/kirill-morozov-n/a
 **Recently merged**
 
 <!-- recent-prs:start -->
+- [earthaccess-dev/earthaccess#1512](https://github.com/earthaccess-dev/earthaccess/pull/1512): Document how the end of a temporal range is resolved (Dec 2026)
+- [christiansteinert/tibetan-dictionary#170](https://github.com/christiansteinert/tibetan-dictionary/pull/170): Remember the input language between visits (Dec 2026)
+- [Futsch1/medTimer#1926](https://github.com/Futsch1/medTimer/pull/1926): #1824 Keep tag selection when scrolling the tag list (Dec 2026)
+- [tyang816/Awesome-TCM-LLM#6](https://github.com/tyang816/Awesome-TCM-LLM/pull/6): Add Acu361: 3D coordinates of the 361 WHO standard acupoints (Dec 2026)
+- [indic-transliteration/sanscript.js#75](https://github.com/indic-transliteration/sanscript.js/pull/75): Support syncope when transliterating from Brahmic to Roman (Dec 2026)
+- [ecmwf/earthkit-data#1239](https://github.com/ecmwf/earthkit-data/pull/1239): fix(cds): skip the unknown file warning when the request names a format (Dec 2026)
+- [orthanc-server/orthanc-explorer-2#129](https://github.com/orthanc-server/orthanc-explorer-2/pull/129): Complete the Russian translation (Dec 2026)
 - [indic-transliteration/sanscript.js#74](https://github.com/indic-transliteration/sanscript.js/pull/74): Escape accent values in the RegExp character classes (Dec 2026)
-- [agentmorris/MegaDetector#272](https://github.com/agentmorris/MegaDetector/pull/272): Add a batch\_size argument to run\_tiled\_inference (Dec 2026)
-- [ifmeorg/ifme#2578](https://github.com/ifmeorg/ifme/pull/2578): Add Kirill Morozov to contributors (Dec 2026)
-- [digitalpalidictionary/dpd-db#301](https://github.com/digitalpalidictionary/dpd-db/pull/301): #164 docs: fix links to the old website pages and link the GoldenDict API from the install pages (Dec 2026)
-- [daizhige-org/daizhigev20#53](https://github.com/daizhige-org/daizhigev20/pull/53): 三朝北盟会编：据 Kanripo 四库本回改底本现代词窜入 5 处 (Dec 2026)
-- [daizhige-org/daizhigev20#54](https://github.com/daizhige-org/daizhigev20/pull/54): 燕对录：补回被替换为「\*\*」的「本朝」二字 (Dec 2026)
-- [daizhige-org/daizhigev20#52](https://github.com/daizhige-org/daizhigev20/pull/52): README：新增「数据来源与已知限制」一节 (Dec 2026)
-- [daizhige-org/daizhigev20#51](https://github.com/daizhige-org/daizhigev20/pull/51): 云笈七签：卷三补回被替换为「\*\*」的「泛」字（据 Kanripo 诸本） (Dec 2026)
 <!-- recent-prs:end -->
 
 Earlier: 24 merged pull requests to [Kafka UI](https://github.com/provectus/kafka-ui).
