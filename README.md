@@ -53,14 +53,14 @@ I also keep [Awesome Buddhist Open Source](https://github.com/kirill-morozov-n/a
 **Recently merged**
 
 <!-- recent-prs:start -->
-- [earthaccess-dev/earthaccess#1512](https://github.com/earthaccess-dev/earthaccess/pull/1512): Document how the end of a temporal range is resolved (Dec 2026)
-- [christiansteinert/tibetan-dictionary#170](https://github.com/christiansteinert/tibetan-dictionary/pull/170): Remember the input language between visits (Dec 2026)
-- [Futsch1/medTimer#1926](https://github.com/Futsch1/medTimer/pull/1926): #1824 Keep tag selection when scrolling the tag list (Dec 2026)
-- [tyang816/Awesome-TCM-LLM#6](https://github.com/tyang816/Awesome-TCM-LLM/pull/6): Add Acu361: 3D coordinates of the 361 WHO standard acupoints (Dec 2026)
-- [indic-transliteration/sanscript.js#75](https://github.com/indic-transliteration/sanscript.js/pull/75): Support syncope when transliterating from Brahmic to Roman (Dec 2026)
-- [ecmwf/earthkit-data#1239](https://github.com/ecmwf/earthkit-data/pull/1239): fix(cds): skip the unknown file warning when the request names a format (Dec 2026)
-- [orthanc-server/orthanc-explorer-2#129](https://github.com/orthanc-server/orthanc-explorer-2/pull/129): Complete the Russian translation (Dec 2026)
-- [indic-transliteration/sanscript.js#74](https://github.com/indic-transliteration/sanscript.js/pull/74): Escape accent values in the RegExp character classes (Dec 2026)
+- [mampfes/hacs_waste_collection_schedule#8316](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8316): fix(awido\_de): keep GTS/PG collections for azv-hef-rof (Dec 2026)
+- [mampfes/hacs_waste_collection_schedule#8329](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8329): fix(awido\_de): keep GTS/PG collections for azv-hef-rof (3.0) (Dec 2026)
+- [Read-Aloud/read-aloud#552](https://github.com/Read-Aloud/read-aloud/pull/552): Add missing Russian translations (Dec 2026)
+- [SylarLong/iztro#328](https://github.com/SylarLong/iztro/pull/328): fix: accept day 30 of a leap month when the regular month has 29 days (Dec 2026)
+- [6tail/lunar-javascript#76](https://github.com/6tail/lunar-javascript/pull/76): fix: Solar.fromYmd 校验当月天数，拒绝 2月30日、4月31日等不存在的日期 (Dec 2026)
+- [openmrs/openmrs-esm-patient-chart#3960](https://github.com/openmrs/openmrs-esm-patient-chart/pull/3960): (fix) Translate hard-coded accessible names of tables and tab lists (Dec 2026)
+- [buddhist-uni/buddhist-uni.github.io#677](https://github.com/buddhist-uni/buddhist-uni.github.io/pull/677): Show titles that end in ? or ! without the extra colon (Dec 2026)
+- [buddhist-uni/buddhist-uni.github.io#680](https://github.com/buddhist-uni/buddhist-uni.github.io/pull/680): Score rare tag pairs in the similar content footer (Dec 2026)
 <!-- recent-prs:end -->
 
 Earlier: 24 merged pull requests to [Kafka UI](https://github.com/provectus/kafka-ui).
